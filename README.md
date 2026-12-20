@@ -56,7 +56,14 @@ TowerFall/
 
 ### 3. Close TowerFall and apply the patch
 
-Open **Command Prompt** in that folder and run:
+To open **Command Prompt** directly in the game folder:
+
+1. Open the folder containing `TowerFall.exe` in File Explorer.
+2. Click the address bar at the top (or press `Ctrl+L`).
+3. Replace the folder path with `cmd` and press **Enter**.
+4. Command Prompt opens in that folder automatically.
+
+Run the following command:
 
 ```cmd
 python TowerFallFriendlyFire.py --apply
@@ -131,7 +138,7 @@ The script also verifies the expected patched executable SHA-256 internally. The
 ## ↩️ Uninstall / restore
 
 1. **Close TowerFall completely.**
-2. Open Command Prompt in the folder containing the script and game.
+2. Open the folder containing the script and game in File Explorer. Click its address bar (or press `Ctrl+L`), replace the path with `cmd`, and press **Enter** to open Command Prompt in that folder.
 3. Run:
 
 ```cmd
