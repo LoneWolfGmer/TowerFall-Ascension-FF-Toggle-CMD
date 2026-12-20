@@ -22,7 +22,7 @@
 TowerFall Ascension includes a **No Friendly Fire** variant, but the normal co-op menus do not expose it. This patch repurposes the game's developer-console `test` command as **`ffix`**, letting players turn friendly fire **off or on during a co-op session** without installing a separate mod loader.
 
 - ✅ Works in **Quest** and **Dark World DLC** co-op (player-tested).
-- ✅ Toggle at any time in an active co-op level using `ffix`.
+- ✅ Toggle friendly fire after entering a playable Quest or Dark World co-op level using `ffix` in the developer console.
 - ✅ The setting stays in effect when changing levels within the same running game session.
 - ✅ Quitting and reopening the game restores its default friendly-fire behavior.
 - ✅ The installer saves and verifies a backup of your original game executable.
@@ -87,7 +87,7 @@ The console reports the resulting friendly-fire status:
 | **OFF** | Friendly fire **disabled** — co-op teammates are protected by the game's built-in No Friendly Fire behavior. |
 | **ON** | Friendly fire **enabled** — normal behavior restored. |
 
-**Type `ffix` again to switch it back.** The command is designed to be used while playing a co-op level. It may not appear in the console's `help` list because it replaces an existing internal command.
+**Type `ffix` again to switch it back.** The command must be used after entering a playable Quest or Dark World co-op level, not from the main menu or level selection screen. If `ffix` produces no response, enter a playable co-op level and try again. It may not appear in the console's `help` list because it replaces an existing internal command.
 
 ## 🕹️ Tested behavior
 
