@@ -14,7 +14,7 @@ To restore, close the game, then run:
 Only the exact inspected executable is supported. The original is saved as
 TowerFall.exe.ff-original (never overwritten). No game saves are edited.
 The patch replaces only the developer "test" command, not normal gameplay.
-This is an experimental patch: statically checked, not play-tested.
+The ffix patch was owner-tested in Quest and Dark World on v1.3.3.3.
 """
 from __future__ import annotations
 
@@ -132,14 +132,20 @@ def replace_verified(path: Path, data: bytes, expected_current: str, expected_ne
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--exe", type=Path, default=Path(__file__).resolve().with_name("TowerFall.exe"),
-                        help="Path to TowerFall.exe (defaults to the file next to this script).")
+    parser.add_argument("--exe", type=Path, default=None,
+                        help="Path to TowerFall.exe (defaults to the script folder or its parent).")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--apply", action="store_true", help="Install the ffix console command.")
     mode.add_argument("--restore", action="store_true", help="Restore the original executable.")
     args = parser.parse_args()
     try:
-        exe = args.exe.resolve(strict=True)
+        target = args.exe
+        if target is None:
+            folder = Path(__file__).resolve().parent
+            target = folder / "TowerFall.exe"
+            if not os.path.lexists(target):
+                target = folder.parent / "TowerFall.exe"
+        exe = target.resolve(strict=True)
         if exe.name.casefold() != "towerfall.exe" or not exe.is_file():
             raise RuntimeError("Select the TowerFall.exe file.")
         backup = exe.with_name("TowerFall.exe.ff-original")
