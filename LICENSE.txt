@@ -1,0 +1,76 @@
+LoneWolfGmer Personal-Use Freeware License
+Version 1.0
+
+Copyright (c) 2026 LoneWolfGmer, to the extent of applicable copyright
+in the original project materials. All rights not expressly granted
+are reserved.
+
+1. Scope
+
+This license applies to the TowerFall Ascension Friendly Fire Toggle
+utility and accompanying original project materials, but only to the
+extent the project owner holds or controls the rights being licensed.
+The source code is provided for inspection and transparency; this is
+not an open-source license.
+
+2. Permission for personal use
+
+You may download, install, run, inspect the source code, and build
+an unmodified copy of the utility for your own personal, noncommercial
+use, free of charge, with a legitimately obtained copy of the game.
+You may retain personal backup copies.
+
+3. Restrictions
+
+Except where permission has been granted in writing by LoneWolfGmer,
+or where applicable law or GitHub's Terms of Service permits the
+activity, you may not:
+
+- Sell, sublicense, commercially distribute, or otherwise monetize
+  the utility itself, its source code, or its accompanying original
+  project materials.
+- Redistribute or repackage the utility, including modified versions.
+- Modify the utility or create derivative works from the project's
+  protected materials, except as otherwise permitted by law.
+- Remove or misrepresent creator attribution, project branding,
+  copyright or license notices, or claim the project as your own.
+- Present an unofficial copy or derivative as an official release.
+
+Sharing the official GitHub project or release link is encouraged
+and does not require separate permission.
+
+4. Other rights
+
+Nothing in this license restricts rights or exceptions available
+under applicable law, GitHub's Terms of Service (including viewing
+and forking public repositories through GitHub), or existing valid
+third-party licenses. This license does not claim ownership of
+ideas, functionality, independently developed implementations, or
+material for which the project owner does not hold rights.
+
+TowerFall Ascension and Dark World are third-party games. Their
+names, trademarks, code, and assets remain the property of their
+respective rights holders and are not licensed by this document.
+The game itself is not distributed with the utility. This project
+is unofficial and is not affiliated with or endorsed by the game's
+developers or publishers.
+
+5. Permission requests
+
+For permission to redistribute, modify, or use the utility commercially,
+contact the project maintainer, LoneWolfGmer, through the official
+GitHub repository:
+https://github.com/LoneWolfGmer/TowerFall-Ascension-FF-Toggle-CMD
+
+6. Disclaimer
+
+To the maximum extent permitted by applicable law, the utility is
+provided "as is", without warranties of any kind, express or implied,
+including warranties of merchantability, fitness for a particular
+purpose, and noninfringement. To the maximum extent permitted by
+applicable law, the project owner and contributors are not liable
+for damages or losses arising from use of the utility. Nothing in
+this license excludes liability that cannot lawfully be excluded.
+
+Always keep a backup of your original game files before using the
+utility.

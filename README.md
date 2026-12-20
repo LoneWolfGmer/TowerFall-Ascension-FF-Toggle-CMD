@@ -11,7 +11,7 @@
 ![Mod loader](https://img.shields.io/badge/mod%20loader-not%20required-informational)
 ![Release status](https://img.shields.io/badge/release-v1.0%20RC1-orange)
 
-**[Download](#-download) · [Quick start](#-quick-start) · [Commands](#-in-game-command) · [Compatibility](#-compatibility) · [Restore](#-uninstall--restore)**
+**[Download](#-download) · [Quick start](#-quick-start) · [Commands](#-in-game-command) · [Compatibility](#-compatibility) · [Restore](#-uninstall--restore) · [License](#-license--attribution)**
 
 </div>
 
@@ -33,7 +33,7 @@ TowerFall Ascension includes a **No Friendly Fire** variant, but the normal co-o
 
 ## 📦 Download
 
-**[Download TowerFall-Friendly-Fire-v1.0-RC1.zip](TowerFall-Friendly-Fire-v1.0-RC1.zip?raw=true)** (Windows x64).
+**[Download RC1 from the official release](https://github.com/LoneWolfGmer/TowerFall-Ascension-FF-Toggle-CMD/releases/tag/v1.0-rc1)** (Windows x64).
 
 This ZIP contains the standalone Windows patcher, a Python alternative, instructions, source code, and checksums. **Python is not required for the Windows patcher.** Download the named ZIP rather than GitHub's automatically generated source-code archive.
 
@@ -48,7 +48,7 @@ ZIP SHA-256:
 ### What you need
 
 - A **64-bit Windows PC** copy of **TowerFall Ascension v1.3.3.3** (with Dark World if you want to use the DLC mode).
-- The **[RC1 ZIP](TowerFall-Friendly-Fire-v1.0-RC1.zip?raw=true)** above.
+- The **[RC1 ZIP](https://github.com/LoneWolfGmer/TowerFall-Ascension-FF-Toggle-CMD/releases/tag/v1.0-rc1)** above.
 - Your own legitimate installation of the game. **The game itself is not distributed here.**
 
 ### 1. Find the game folder
@@ -200,6 +200,14 @@ The Windows patcher is unsigned and intentionally modifies a local game executab
 - **Friendly fire resets on game restart.** Enable it each time you want it off.
 - Other executable-altering mods may be incompatible; avoid stacking patches without checking.
 - This is a **community-made, unofficial project**, not affiliated with or endorsed by TowerFall's developers.
+
+## 📜 License & attribution
+
+This project is distributed under the [LoneWolfGmer Personal-Use Freeware License](LICENSE.txt). It is **free for personal, noncommercial use**, with source code available for inspection. It is not an open-source license.
+
+Please share the official project or release link rather than uploading copies elsewhere. Redistribution, modification, commercial use, and removal or misrepresentation of creator attribution require permission, subject to applicable law and GitHub's Terms of Service. See the full license for details.
+
+Project maintainer and creator attribution: **LoneWolfGmer**. TowerFall Ascension and Dark World are owned by their respective rights holders; this is an unofficial utility.
 
 ## 🤝 Help test other versions
 
