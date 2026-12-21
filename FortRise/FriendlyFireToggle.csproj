@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>FriendlyFireToggle</AssemblyName>
+    <Version>0.2.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="TowerFall" HintPath="$(FortRisePath)/TowerFall.Patch.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(FortRisePath)/0Harmony.dll" Private="false" />
+    <Reference Include="FNA" HintPath="$(FortRisePath)/FNA.dll" Private="false" />
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions"
+               HintPath="$(FortRisePath)/Microsoft.Extensions.Logging.Abstractions.dll" Private="false" />
+  </ItemGroup>
+
+  <Target Name="CheckFortRisePath" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(FortRisePath)/TowerFall.Patch.dll')"
+           Text="Set FortRisePath to a FortRise 5.5.0 install that has launched TowerFall at least once." />
+  </Target>
+</Project>

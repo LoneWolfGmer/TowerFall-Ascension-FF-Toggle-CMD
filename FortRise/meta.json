@@ -1,0 +1,10 @@
+{
+  "name": "LoneWolfGmer_FriendlyFireToggle",
+  "displayName": "Friendly Fire Toggle",
+  "version": "0.2.0",
+  "description": "Defaults friendly fire to Off in Quest and Dark World and adds a live pause-menu toggle.",
+  "dll": "FriendlyFireToggle.dll",
+  "dependencies": [
+    { "name": "FortRise", "version": "5.5.0" }
+  ]
+}
